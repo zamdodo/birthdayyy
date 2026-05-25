@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>happy birthdayayay!</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>very happy wala birthday dhratiii</h1>
+
+       <div class="flip-card">
+
+    <div class="flip-card-inner">
+
+        <!-- FRONT -->
+
+        <div class="flip-card-front">
+
+            <img src="dhrati.jpg">
+
+        </div>
+
+        <!-- BACK -->
+
+        <div class="flip-card-back">
+
+            <h2>the extra extra butter of my life</h2>
+
+        </div>
+
+    </div>
+
+</div>
+
+        <p class="main-text">
+            so very thank you for being the amazing friend you are
+            i love you with all my heart, liver and diaphragm!
+        </p>
+
+        <!-- BUTTON -->
+        <button onclick="showGallery()">
+            click me <3
+        </button>
+
+        <!-- HIDDEN GALLERY -->
+        <div id="gallery" class="hidden">
+
+            <h2>us forever and ever</h2>
+
+            <div class="gallery-container">
+
+                <div class="photo-card">
+                    <img src="1st.jpg" onclick="openImage(this.src)">
+                    <p>you are my comfort person</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="2nd.jpg" onclick="openImage(this.src)">
+                    <p>you make me happy</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="3rd.jpg" onclick="openImage(this.src)">
+                    <p>you make me my best self</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="4th.jpg" onclick="openImage(this.src)">
+                    <p>you make me feel loved</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="5th.jpg" onclick="openImage(this.src)">
+                    <p>the best thing that happened to me in class 6th</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- POPUP IMAGE VIEWER -->
+
+    <div id="popup" class="popup">
+
+        <span class="close" onclick="closeImage()">
+            ✖
+        </span>
+
+        <img id="popup-img">
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
